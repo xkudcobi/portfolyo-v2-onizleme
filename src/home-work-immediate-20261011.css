@@ -1,0 +1,10 @@
+/* Film-derived first frame: never an archive cover, never an empty video box. */
+.editorial-2026.home-page .work-media-link > img[data-work-preview-frame] {
+  position:absolute; inset:0; z-index:0; width:100%; height:100%;
+  object-fit:contain; pointer-events:none; transform:none;
+}
+.editorial-2026.home-page .work-media-link > video[data-work-frame-ready="true"] + img[data-work-preview-frame] {
+  visibility:hidden;
+}
+
+

@@ -1,0 +1,3 @@
+# Bu adres yalnızca özel bir önizlemedir; arama motorlarına kapalı.
+User-agent: *
+Disallow: /

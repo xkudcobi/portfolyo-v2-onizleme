@@ -1,0 +1,11 @@
+{
+  "name": "kudret-portfolio-v2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "build:activity": "node build-activity.cjs",
+    "check": "node --check app.js && node --check server.cjs && node --check src/portfolio-motion.js && node --check src/activity-stage.js && node --check assets/personal/activity-drawing.js"
+  }
+}

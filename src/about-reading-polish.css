@@ -1,0 +1,8 @@
+/* Improve paragraph endings without changing the authored text layout. */
+.editorial-2026.about-page :is(.about-bio-copy, .about-manifesto-copy) p {
+  text-align: justify;
+  text-align-last: left;
+  text-wrap: pretty;
+}
+
+

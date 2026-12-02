@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html data-work-preview-loading="true" lang="tr">
+<head>
+<base href="./"/>
+<meta charset="utf-8"/>
+<script src="src/motion-policy-20261012.js"></script>
+<meta content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" name="viewport"/>
+<style>
+    html.is-page-arriving::before,
+    html.is-page-leaving::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 9500;
+      background: #ee2c3d;
+      pointer-events: none;
+    }
+  </style>
+<script>
+    try {
+      if (sessionStorage.getItem("effepinna:page-transition") === "pending") {
+        document.documentElement.classList.add("is-page-arriving");
+      }
+    } catch (error) {}
+  </script>
+<title>Kudret Polat Coşkun — Portfolyo</title>
+<meta content="Efendi Creative'in kurucu ortağıyım. İşletmeler için web siteleri, yönetim panelleri ve otomasyonlar kuruyorum." name="description"/>
+<link href="assets/personal/mark.jpg" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/personal/mark.jpg" rel="icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256" type="image/x-icon"/>
+<link href="assets/personal/mark.jpg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="src/home-styles.css?v=20261009-performance-02" rel="stylesheet"/>
+<link as="font" crossorigin="" href="assets/fonts/instrument-sans/InstrumentSans-Variable.woff2" rel="preload" type="font/woff2"/>
+<script src="src/typography.js?v=20260922-instrument-sans-01" type="module"></script>
+<script src="src/page-loading-home-work-20261011.js"></script>
+<script defer="" src="src/media-readiness.js?v=20261010-work-article-03"></script>
+<script src="src/navigation-safety-home-work-20261011.js"></script>
+<meta content="noindex, nofollow" name="robots"/>
+<link href="src/home-work-immediate-20261011.css" rel="stylesheet"/>
+<script defer="" src="src/home-work-autoplay-20261011-02.js"></script>
+<link href="personal.css" rel="stylesheet"/>
+<link href="src/portfolio-motion.css" rel="stylesheet"/></head>
+<body class="editorial-2026 home-page site-unified">
+<button aria-controls="pixelMenu" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
+<span></span>
+<span></span>
+</button>
+<div aria-hidden="true" class="pixel-menu" id="pixelMenu">
+<div aria-hidden="true" class="pixel-menu-grid"></div>
+<nav aria-label="Full-screen navigation" class="pixel-menu-nav">
+<a data-menu-home="" href="index.html">Ana sayfa</a>
+<div aria-label="Site language" class="menu-languages" role="group"><span aria-current="true" lang="tr">TR</span></div>
+<a href="work/index.html">Projeler</a>
+<a class="menu-collaborations" href="index.html#collaborations-title"><span>Ajanslar &amp;</span> <span>markalar</span></a>
+<a href="about/index.html">Hakkımda</a>
+<a href="contact/index.html">İletişim</a>
+<a href="work/index.html">Deneyler</a>
+<a href="https://github.com/xkudcobi">GitHub</a>
+<a aria-current="page" aria-label="Effepinna home" class="pixel-menu-home" href="index.html">
+<img alt="" class="menu-home-logo menu-home-logo--red" height="56" src="assets/personal/signature.svg" width="48"/>
+<img alt="" class="menu-home-logo menu-home-logo--white" height="56" src="assets/personal/signature-white.svg" width="48"/>
+</a>
+</nav>
+</div>
+<div class="home-opening">
+<header aria-label="Fabio Pinna homepage header" class="hero">
+<h1 class="visually-hidden">Kudret Polat Coşkun — Web, dijital ürünler ve otomasyon</h1>
+<div class="backline"></div>
+<div class="notranslate" id="letters" translate="no"></div>
+<canvas id="stage"></canvas>
+<div aria-hidden="true" class="object-layer" id="objectLayer"></div>
+<img alt="" aria-hidden="true" class="ragdoll-head" id="ragdollHead" src="assets/personal/karakter/ragdoll/testa-animata.gif"/>
+<svg aria-hidden="true" class="ragdoll-cursor-hint" focusable="false" id="ragdollCursorHint" viewbox="0 0 108 108">
+<defs>
+<path d="M54 8a46 46 0 1 1 0 92a46 46 0 1 1 0-92" id="ragdollCursorHintPath"></path>
+</defs>
+<g class="ragdoll-cursor-hint__entry">
+<g class="ragdoll-cursor-hint__spinner">
+<text lengthadjust="spacing" textlength="278">
+<textpath href="#ragdollCursorHintPath">TUT · SÜRÜKLE · BIRAK ·</textpath>
+</text>
+</g>
+</g>
+</svg>
+<div class="ui">
+<a aria-label="Fabio Pinna home" class="hero-signature" href="index.html">
+<img alt="Kudret Polat Coşkun signature" src="assets/personal/signature.svg"/>
+</a>
+<div aria-label="Roles" class="hero-roles">
+<span>Kudret Polat Coşkun</span>
+<i aria-hidden="true"></i>
+<span>Geliştirici &amp; kurucu ortak</span>
+</div>
+</div>
+<div aria-hidden="true" aria-label="Ragdoll controls" class="controls is-waiting" inert="">
+<button aria-label="Reset the scene" class="ragdoll-tool" id="resetBtn" title="Reset the scene" type="button">
+<span aria-hidden="true" style="display:block;width:calc(var(--tool-symbol-width,32px) * 768 / 688);aspect-ratio:768 / 748;pointer-events:none;background:url(assets/personal/icons/reset.svg) center/contain no-repeat"></span>
+</button>
+<button aria-label="Drop an object" class="ragdoll-tool" id="objectBtn" title="Drop an object" type="button">
+<img alt="" height="487" src="assets/personal/icons/plus.svg" width="500"/>
+</button>
+</div>
+</header>
+<div class="hero-aside">
+<a aria-label="Available for freelance collaborations. Get in touch" class="hero-availability" href="contact/index.html">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/personal/karakter/rozet.svg"/><img alt="" class="hero-doodle" src="assets/personal/karakter/doodle_teste.webp"/></picture>
+<svg aria-hidden="true" class="hero-availability__ring" viewbox="0 0 200 200">
+<defs>
+<path d="M100,16 a84,84 0 1,1 0,168 a84,84 0 1,1 0,-168" id="availability-circle"></path>
+<mask height="200" id="availability-outside" maskunits="userSpaceOnUse" style="mask-type: luminance" width="200" x="0" y="0">
+<rect fill="white" height="200" width="200"></rect>
+<circle cx="100" cy="100" fill="black" r="73"></circle>
+</mask>
+</defs>
+<g mask="url(#availability-outside)">
+<g class="hero-availability__entry"><text><textpath href="#availability-circle" lengthadjust="spacing" textlength="520">YENİ FİKİRLER İÇİN BİRLİKTE ÜRETELİM. </textpath></text></g>
+</g>
+</svg>
+</a>
+<ul aria-label="Skills" class="hero-skills" lang="en">
+<li>Ürün geliştirme</li>
+<li>Web tasarım</li>
+<li>Yönetim panelleri</li>
+<li>Otomasyon</li>
+<li>Yapay zekâ entegrasyonu</li>
+</ul>
+</div>
+</div>
+<main class="home-content">
+<section class="portfolio-activity" aria-labelledby="portfolio-activity-title" data-portfolio-activity>
+  <header class="portfolio-activity__header">
+    <div>
+      <h2 id="portfolio-activity-title">GitHub aktivitesi</h2>
+      <p data-activity-summary hidden></p>
+    </div>
+    <a href="https://github.com/xkudcobi" target="_blank" rel="noopener noreferrer">GitHub profili</a>
+  </header>
+  <div class="portfolio-activity__stage" data-activity-stage hidden>
+    <canvas role="img" aria-label="GitHub ve diğer çalışmaların katkı grafiği"></canvas>
+    <p class="portfolio-activity__tip" data-activity-tip aria-hidden="true" hidden></p>
+    <div class="portfolio-activity__modes" role="group" aria-label="Grafik görünümü">
+      <button type="button" data-activity-mode="grid" aria-pressed="true">Izgara</button>
+      <button type="button" data-activity-mode="skyline" aria-pressed="false">Silüet</button>
+      <button type="button" data-activity-mode="ring" aria-pressed="false">Halka</button>
+      <button type="button" data-activity-mode="terminal" aria-pressed="false">Terminal</button>
+    </div>
+  </div>
+</section>
+<section class="manifesto editorial-grid" id="manifesto-title">
+<svg aria-hidden="true" class="manifesto-path" focusable="false" preserveaspectratio="none" viewbox="0 0 1440 1320">
+<defs>
+<lineargradient id="manifesto-path-gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#0a0a0a"></stop>
+<stop offset="14%" stop-color="#0a0a0a"></stop>
+<stop offset="30%" stop-color="#ef233c"></stop>
+<stop offset="100%" stop-color="#ef233c"></stop>
+</lineargradient>
+<filter height="116%" id="manifesto-path-roughen" width="116%" x="-8%" y="-8%">
+<feturbulence basefrequency="0.9" numoctaves="2" result="noise" seed="7" type="fractalNoise"></feturbulence>
+<fedisplacementmap in="SourceGraphic" in2="noise" scale="2.4" xchannelselector="R" ychannelselector="G"></fedisplacementmap>
+</filter>
+</defs>
+<path class="manifesto-path-line" d="M -120 86 C 210 212 590 170 716 42 C 812 -56 420 360 360 462 C 300 566 640 414 872 330 C 1088 252 1264 236 1230 354 C 1192 486 1090 574 1228 604 C 1360 634 1470 654 1560 738 C 1640 812 1540 942 1432 1048 C 1314 1164 1190 1242 1006 1306"></path>
+</svg>
+<div class="manifesto-copy">
+<p class="manifesto-copy__intro" data-scroll-copy="">Web siteleri ve dijital ürünler geliştiriyorum.</p>
+<figure class="manifesto-copy__face"><img alt="Kudret Polat Coşkun" decoding="async" height="1500" sizes="(max-width: 760px) 150px, 200px" src="assets/personal/mark.jpg" width="1000"/></figure>
+<p class="manifesto-copy__body" data-scroll-copy="">Fikirden tasarıma, tasarımdan çalışan ürüne: web siteleri, yönetim panelleri ve hayatı kolaylaştıran otomasyonlar kuruyorum.</p>
+<p class="manifesto-copy__note">Efendi Creative’in kurucu ortağıyım. Ankara’dan, her yere.</p>
+<a class="editorial-link manifesto-copy__link" href="about/index.html">Hakkımda <span aria-hidden="true">→</span></a>
+</div>
+</section>
+<section aria-labelledby="work-title" class="work">
+<div class="section-heading"><h2 id="work-title"><a href="work/index.html">Seçilmiş projeler</a></h2></div>
+<article class="work-row">
+<div class="work-copy"><h3 data-scroll-copy="">Sezar</h3><div class="work-meta"><p class="work-year">2026</p><p class="work-role">Yönetim paneli</p></div></div>
+<figure class="work-media">
+<a aria-label="Sezar projesini incele" class="work-media-link" href="work/sezar.html" style="--work-hover-color: #fdc400">
+<img alt="Sezar" aria-hidden="true" data-work-preview-frame="" decoding="async" fetchpriority="high" height="592" loading="eager" src="assets/personal/sezar.svg" width="1001"/>
+<span aria-hidden="true" class="work-hover-tint"></span>
+<img alt="Sezar" aria-hidden="true" class="work-hover-logo" decoding="async" loading="lazy" src="assets/personal/sezar-logo.svg"/>
+</a>
+</figure>
+</article>
+<article class="work-row">
+<div class="work-copy"><h3 data-scroll-copy="">JUNK</h3><div class="work-meta"><p class="work-year">2026</p><p class="work-role">Dijital günlük ve oda</p></div></div>
+<figure class="work-media">
+<a aria-label="JUNK projesini incele" class="work-media-link" href="work/junk.html" style="--work-hover-color: #f80029">
+<img alt="JUNK" aria-hidden="true" data-work-preview-frame="" decoding="async" fetchpriority="high" height="592" loading="eager" src="assets/personal/junk.svg" width="1001"/>
+<span aria-hidden="true" class="work-hover-tint"></span>
+<img alt="JUNK" aria-hidden="true" class="work-hover-logo" decoding="async" loading="lazy" src="assets/personal/junk-logo.svg"/>
+</a>
+</figure>
+</article>
+<article class="work-row">
+<div class="work-copy"><h3 data-scroll-copy="">Flow</h3><div class="work-meta"><p class="work-year">2026</p><p class="work-role">Restoran yönetim sistemi</p></div></div>
+<figure class="work-media">
+<a aria-label="Flow projesini incele" class="work-media-link" href="work/flow.html" style="--work-hover-color: #ee2c3d">
+<img alt="Flow" aria-hidden="true" data-work-preview-frame="" decoding="async" fetchpriority="high" height="592" loading="eager" src="assets/personal/flow.svg" width="1001"/>
+<span aria-hidden="true" class="work-hover-tint"></span>
+<img alt="Flow" aria-hidden="true" class="work-hover-logo" decoding="async" loading="lazy" src="assets/personal/flow-logo.svg"/>
+</a>
+</figure>
+</article>
+<article class="work-row">
+<div class="work-copy"><h3 data-scroll-copy="">Kaydet</h3><div class="work-meta"><p class="work-year">2026</p><p class="work-role">Masaüstü uygulaması</p></div></div>
+<figure class="work-media">
+<a aria-label="Kaydet projesini incele" class="work-media-link" href="work/kaydet.html" style="--work-hover-color: #ff88a4">
+<img alt="Kaydet" aria-hidden="true" data-work-preview-frame="" decoding="async" fetchpriority="high" height="592" loading="eager" src="assets/personal/kaydet.svg" width="1001"/>
+<span aria-hidden="true" class="work-hover-tint"></span>
+<img alt="Kaydet" aria-hidden="true" class="work-hover-logo" decoding="async" loading="lazy" src="assets/personal/kaydet-logo.svg"/>
+</a>
+</figure>
+</article>
+<article class="work-row">
+<div class="work-copy"><h3 data-scroll-copy="">bızz</h3><div class="work-meta"><p class="work-year">2026</p><p class="work-role">Chrome eklentisi</p></div></div>
+<figure class="work-media">
+<a aria-label="bızz projesini incele" class="work-media-link" href="work/bizz.html" style="--work-hover-color: #050801; --work-hover-inset: 2.619%">
+<img alt="bızz" aria-hidden="true" data-work-preview-frame="" decoding="async" fetchpriority="high" height="592" loading="eager" src="assets/personal/projeler/bizz/hero.png" width="1001"/>
+<span aria-hidden="true" class="work-hover-tint"></span>
+<img alt="bızz" aria-hidden="true" class="work-hover-logo" decoding="async" height="318" loading="lazy" src="assets/personal/bizz-logo.svg" width="399"/>
+</a>
+</figure>
+</article>
+</section>
+<div class="portfolio-star" data-portfolio-star aria-hidden="true">
+  <svg class="portfolio-star__art" viewBox="-8 -8 116 116" focusable="false">
+    <defs>
+      <path id="portfolio-star-shape" d="M43 0h14v33l24-24 10 10-24 24h33v14H67l24 24-10 10-24-24v33H43V67L19 91 9 81l24-24H0V43h33L9 19 19 9l24 24z"/>
+      <filter id="portfolio-star-relief" x="-15%" y="-15%" width="130%" height="130%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="1.65" result="blur"/>
+        <feOffset in="blur" dx="1.8" dy="2.4" result="offset"/>
+        <feComposite in="SourceAlpha" in2="offset" operator="out" result="edge"/>
+        <feFlood flood-color="#76615c" flood-opacity=".46" result="shade"/>
+        <feComposite in="shade" in2="edge" operator="in" result="inside"/>
+        <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="inside"/></feMerge>
+      </filter>
+    </defs>
+    <use class="portfolio-star__relief" href="#portfolio-star-shape" filter="url(#portfolio-star-relief)"/>
+    <use class="portfolio-star__flat" href="#portfolio-star-shape"/>
+  </svg>
+</div>
+<section aria-labelledby="services-title" class="editorial-services editorial-grid"><h2 data-scroll-copy="" id="services-title">Hizmetler</h2><p class="services-copy" data-scroll-copy="">Fikirden yayına: işletmenin ihtiyacını anlayıp web siteleri, paneller ve dijital araçlar geliştiriyorum. Tasarımı ve yazılımı aynı hedef etrafında birleştiriyorum.</p><div class="services-detail-grid"><div class="services-list"><div aria-hidden="true" class="editorial-curve editorial-curve--vertical" data-editorial-curve=""><svg preserveaspectratio="none" viewbox="0 0 100 96"><path d="M 0 48 Q 50 48 100 48"></path></svg></div><ul><li data-scroll-copy="">Ürün geliştirme</li><li data-scroll-copy="">Web tasarım</li><li data-scroll-copy="">Yönetim panelleri</li><li data-scroll-copy="">Otomasyon</li><li data-scroll-copy="">Yapay zekâ entegrasyonu</li></ul></div><a aria-label="Available for freelance collaborations. Write to me" class="services-mark hero-availability" data-scroll-media="" href="contact/index.html#scrivimi"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/personal/karakter/rozet.svg"/><img alt="" decoding="async" loading="lazy" src="assets/personal/karakter/doodle_teste.webp"/></picture><svg aria-hidden="true" class="hero-availability__ring" viewbox="0 0 200 200">
+<defs>
+<path d="M100,16 a84,84 0 1,1 0,168 a84,84 0 1,1 0,-168" id="services-availability-circle"></path>
+<mask height="200" id="services-availability-outside" maskunits="userSpaceOnUse" style="mask-type: luminance" width="200" x="0" y="0">
+<rect fill="white" height="200" width="200"></rect>
+<circle cx="100" cy="100" fill="black" r="73"></circle>
+</mask>
+</defs>
+<g mask="url(#services-availability-outside)">
+<g class="hero-availability__entry"><text><textpath href="#services-availability-circle" lengthadjust="spacing" textlength="520">YENİ FİKİRLER İÇİN BİRLİKTE ÜRETELİM. </textpath></text></g>
+</g>
+</svg></a><ul aria-label="Areas of work" class="services-summary"><li data-scroll-copy="">Teknik danışmanlık</li><li data-scroll-copy="">Fikir &amp; ürün planlama</li><li data-scroll-copy="">Arayüz tasarımı</li><li data-scroll-copy="">Yönetim panelleri</li><li data-scroll-copy="">Otomasyon</li><li data-scroll-copy="">Web geliştirme</li><li data-scroll-copy="">Etkileşim tasarımı</li><li data-scroll-copy="">Dijital araçlar</li></ul></div></section>
+<section aria-labelledby="collaborations-title" class="editorial-collaborations editorial-grid">
+<h2 id="collaborations-title">Birlikte üretelim</h2>
+<div aria-hidden="true" class="editorial-curve editorial-curve--collab"><div class="collaboration-ragdoll" data-collaboration-ragdoll=""></div></div>
+<div class="collaborations-intro"><p data-scroll-copy="">Aklında bir fikir, çözmek istediğin bir sorun veya geliştirmeyi düşündüğün bir ürün varsa oradan başlayabiliriz.</p><a class="editorial-link" href="contact/index.html#scrivimi">Bana yaz <span aria-hidden="true">→</span></a></div>
+<article class="collaboration-agencies"><h3>Ajanslar için</h3><p data-scroll-copy="">Ajanslara web geliştirme, yönetim panelleri ve teknik uygulama süreçlerinde dışarıdan destek veriyorum.</p><a class="editorial-link" href="index.html#collaborations-title">Ajanslar için <span aria-hidden="true">→</span></a></article>
+<article class="collaboration-brands"><h3>Markalar ve işletmeler için</h3><p data-scroll-copy="">İşletmelerin günlük işlerini sadeleştiren web siteleri, otomasyonlar ve yönetim araçları geliştiriyorum.</p><a class="editorial-link" href="index.html#collaborations-title">İşletmeler için <span aria-hidden="true">→</span></a></article>
+</section>
+<section aria-labelledby="home-blog-title" class="home-blog editorial-grid"><svg aria-hidden="true" class="news-wave" preserveaspectratio="none" viewbox="0 0 1000 120"><path d="M0 120 Q500 120 1000 120 L1000 240 L0 240Z"></path></svg><h2 data-scroll-copy="" id="home-blog-title">Deneyler</h2>
+<a aria-label="bızz" class="home-blog__featured-media" href="work/bizz.html"><img alt="bızz" decoding="async" height="1152" loading="lazy" sizes="(max-width: 760px) 100vw, 100vw" src="assets/personal/projeler/bizz/hero.png" width="2048"/></a>
+<article class="home-blog__featured-copy"><h3 data-scroll-copy="">bızz</h3><p data-scroll-copy="">Web sayfasını renkli bir imleç sürüsüne parça parça yeniden kurdurup tanıtım videosuna çeviren Chrome eklentisi.</p><a aria-label="bızz" class="editorial-link" href="work/bizz.html">Projeyi incele <span aria-hidden="true">→</span></a></article>
+<nav aria-label="Other article previews" class="home-blog__thumbs"><a aria-label="Photobooth" class="home-blog__thumbnail" href="work/photobooth.html"><img alt="Photobooth" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/photobooth.svg" width="1658"/></a><a aria-label="Kuyumcu Pano" class="home-blog__thumbnail" href="work/kuyumcu-pano.html"><img alt="Kuyumcu Pano" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/kuyumcu-pano.svg" width="1658"/></a><a aria-label="GoldBeans" class="home-blog__thumbnail" href="work/goldbeans.html"><img alt="GoldBeans" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/goldbeans.svg" width="1658"/></a><a aria-label="Pocketdesk" class="home-blog__thumbnail" href="work/pocketdesk.html"><img alt="Pocketdesk" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/pocketdesk.svg" width="1658"/></a><a aria-label="Baraka Mimarlık" class="home-blog__thumbnail" href="work/baraka-mimarlik.html"><img alt="Baraka Mimarlık" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/baraka-mimarlik.svg" width="1658"/></a><a aria-label="Yerküre" class="home-blog__thumbnail" href="work/yerkure.html"><img alt="Yerküre" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/yerkure.svg" width="1658"/></a></nav><div class="home-blog__other"><h3 data-scroll-copy="">Diğer projeler</h3><nav aria-label="Other articles" class="home-blog__articles"><a class="home-blog__article" href="work/photobooth.html"><span data-scroll-copy="">Photobooth</span><span class="home-blog__category" data-scroll-copy="">Websitesi</span><span aria-hidden="true">→</span></a><a class="home-blog__article" href="work/kuyumcu-pano.html"><span data-scroll-copy="">Kuyumcu Pano</span><span class="home-blog__category" data-scroll-copy="">Dükkan ekranı</span><span aria-hidden="true">→</span></a><a class="home-blog__article" href="work/goldbeans.html"><span data-scroll-copy="">GoldBeans</span><span class="home-blog__category" data-scroll-copy="">Kafe web sitesi</span><span aria-hidden="true">→</span></a></nav><a class="editorial-link" href="work/index.html">Tüm projeler <span aria-hidden="true">→</span></a></div><div class="editorial-signoff"><span class="news-wordmark notranslate" translate="no">kudret</span><div aria-hidden="true" class="news-face eye-track"><img alt="" decoding="async" loading="lazy" width="632" height="632" src="assets/personal/karakter/profil-taban.png"/><svg class="eye-overlay" focusable="false" viewBox="0 0 632 632" data-eye-travel-x="17" data-eye-travel-y="4.5"><defs><clipPath id="news-eye-clip"><path d="M108 328 Q137 299 177 324 Q141 351 108 328 Z"/></clipPath></defs><ellipse class="eye-pupil-svg" clip-path="url(#news-eye-clip)" cx="140" cy="328" rx="10.4" ry="11.2"/></svg></div></div></section>
+<div class="portfolio-hands" data-portfolio-hands aria-hidden="true">
+  <svg class="portfolio-hands__fallback" viewBox="0 0 1000 310" focusable="false">
+    <defs>
+      <path id="portfolio-hand-outline" d="M-20 80 112 58q46-7 71-22 57-34 121 8l56 42 130 68q19 10 11 22-5 8-21 4l-123-50 38 53q12 17 2 26-10 8-25-9l-49-53 26 60q9 18-3 24-10 5-21-12l-38-58 14 46q5 18-7 22-10 3-18-12l-40-67q-20-5-41-22-22-19-60-15L-20 157z"/>
+    </defs>
+    <use class="portfolio-hands__left" href="#portfolio-hand-outline"/>
+    <g transform="translate(1000 310) scale(-1 -1)"><use class="portfolio-hands__right" href="#portfolio-hand-outline"/></g>
+  </svg>
+  <canvas class="portfolio-hands__canvas"></canvas>
+</div>
+</main>
+<footer class="site-footer" id="contact">
+<div aria-hidden="true" class="footer-rule footer-rule-top"></div>
+<div class="footer-services-block">
+<p class="footer-name"><span class="notranslate" translate="no">Kudret Coşkun</span></p>
+<ul aria-label="Services" class="footer-services">
+<li>Ürün geliştirme</li>
+<li>Web tasarım</li><li>Yönetim panelleri</li><li>Otomasyon</li>
+<li>Yapay zekâ entegrasyonu</li>
+</ul>
+</div>
+<figure class="footer-figure">
+<div aria-hidden="true" class="footer-ragdoll-scene" data-footer-ragdoll=""></div>
+</figure>
+<div class="footer-based">
+<div class="footer-based-copy">
+<p><strong>Konum</strong></p>
+<p>Ankara, Türkiye</p>
+<p>Efendi Creative</p>
+</div>
+</div>
+<img alt="Kudret Coşkun signature" class="footer-signature" decoding="async" loading="lazy" src="assets/personal/signature.svg"/>
+<div aria-hidden="true" class="footer-rule footer-rule-bottom"></div>
+<div class="footer-links">
+<p class="footer-info">Kudret Polat Coşkun · Ankara</p><p><strong>İletişim:</strong></p>
+<a href="mailto:kudretpolatcoskun@gmail.com">kudretpolatcoskun@gmail.com</a>
+<nav aria-label="Social links" class="footer-social"><a href="https://github.com/xkudcobi" rel="noopener noreferrer" target="_blank">GitHub</a></nav>
+<a class="footer-email" href="mailto:kudretpolatcoskun@gmail.com">kudretpolatcoskun@gmail.com</a>
+</div>
+<div aria-hidden="true" class="footer-red-strip"></div>
+</footer>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="src/footer-ragdoll-head-safe-20261011.js" type="module"></script>
+<script src="src/collaboration-ragdoll.js?v=20261009-performance-02" type="module"></script>
+<script src="src/main.js?v=20261009-performance-02" type="module"></script>
+<script src="src/home-sections.js?v=20261002-editorial-01" type="module"></script>
+<script src="src/editorial-motion.js?v=20261009-performance-02" type="module"></script>
+<script src="src/site-experience.js?v=20261125-honorable-01" type="module"></script>
+<script src="src/portfolio-motion.js" type="module"></script>
+<script defer="True" src="personal.js"></script></body>
+</html>

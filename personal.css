@@ -1,0 +1,16 @@
+/* Personal content only. Archived styles control the original site layout. */
+.work-media-link>img[data-work-preview-frame]{opacity:1!important;visibility:visible!important}
+.personal-project{position:relative;z-index:2;background:white;color:var(--red);padding:150px 3vw 100px;margin-bottom:100vh}
+.personal-project .work-detail-intro{position:static;display:block;padding:0 0 60px;max-width:1100px}
+.personal-project h1{font-size:clamp(50px,8vw,130px);letter-spacing:-.055em;line-height:1;margin:36px 0}
+.personal-project .work-detail-intro p{max-width:850px;font-size:clamp(18px,2vw,29px);line-height:1.35;margin:24px 0}
+.personal-project .work-detail-intro .personal-stack{font-size:14px}
+.personal-project .editorial-link{display:inline-block;margin:0 35px 20px 0}
+.personal-project>.work-detail-media{display:block;width:100%;max-height:80vh;object-fit:contain;background:#f5f5f2}
+.personal-project-section{display:grid;grid-template-columns:1fr 2fr;gap:24px;margin:75px 0;max-width:1300px}
+.personal-project-section h2{font-size:32px;margin:0}.personal-project-section p{grid-column:2;line-height:1.5;font-size:20px;margin:0}
+@media(max-width:760px){.personal-project{padding-top:120px}.personal-project-section{grid-template-columns:1fr;margin:45px 0}.personal-project-section p{grid-column:1;font-size:17px}}
+.editorial-2026 .editorial-signoff .news-face { aspect-ratio: 1; }
+.editorial-2026 .editorial-signoff .news-face > img { filter: none; }
+.editorial-2026 .news-face .eye-overlay { height: 100%; }
+.editorial-2026 .eye-track .eye-pupil-svg { fill: #221b18; }

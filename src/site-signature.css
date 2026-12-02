@@ -1,0 +1,62 @@
+/* The homepage is the reference for every page's opening signature.
+   Explicit overrides retire differing legacy page rules without affecting menu/footer marks. */
+.site-unified {
+  --signature-width: clamp(132px, 10vw, 190px);
+  --signature-top: clamp(24px, 2vw, 36px);
+  --signature-left: max(20px, calc(100vw * 48 / 1908));
+}
+.site-unified :is(.hero-signature,.work-detail-logo,.work-page-logo,.blog-logo,.about-logo,.contact-logo,.collab-logo,.shop-logo) {
+  width: var(--signature-width) !important;
+  max-width: none !important;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+.site-unified :is(.hero-signature,.work-detail-logo,.work-page-logo,.blog-logo,.about-logo,.contact-logo,.collab-logo,.shop-logo) > img {
+  width: 100% !important;
+  height: auto !important;
+}
+.site-unified .work-detail-layout {
+  padding-top: var(--signature-top) !important;
+  padding-left: var(--signature-left) !important;
+}
+.site-unified .work-detail-sidebar { padding-top: 0 !important; }
+.site-unified .communis-header {
+  padding-top: var(--signature-top) !important;
+  padding-left: var(--signature-left) !important;
+}
+.site-unified :is(.about-header,.contact-header) {
+  top: var(--signature-top) !important;
+  left: var(--signature-left) !important;
+  padding: 0 !important;
+}
+.site-unified .work-page-header {
+  padding-top: var(--signature-top) !important;
+  padding-left: var(--signature-left) !important;
+  align-items: start;
+}
+.site-unified.blog-article-page .blog-header {
+  padding-top: var(--signature-top) !important;
+  padding-left: var(--signature-left) !important;
+}
+.site-unified.blog-editorial-page .blog-logo {
+  top: var(--signature-top) !important;
+  left: var(--signature-left) !important;
+}
+.site-unified.blog-article-page .blog-logo {
+  position: relative !important; top: auto !important; left: auto !important;
+}
+.site-unified .collab-surface { padding-left: var(--signature-left) !important; }
+.site-unified .collab-logo { top: var(--signature-top) !important; }
+.site-unified .shop-header {
+  padding-top: var(--signature-top) !important;
+  padding-left: var(--signature-left) !important;
+  grid-template-columns: var(--signature-width) minmax(0,1fr) !important;
+  column-gap: 28px;
+}
+.site-unified .shop-header :is(h1,.shop-section-name) { grid-column: 2 !important; }
+.site-unified .shop-header .shop-header-note { grid-column: 1 / -1; }
+@media(max-width:760px) {
+  .site-unified { --signature-width: 132px; --signature-top: 12px; }
+}
+
+

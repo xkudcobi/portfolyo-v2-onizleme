@@ -1,0 +1,31 @@
+.magnetic-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  color: #ee2c3d;
+  border: 1.5px solid currentColor;
+  pointer-events: none;
+  z-index: 2147483647;
+  opacity: 0;
+  transition: opacity 160ms ease, color 160ms ease;
+  will-change: transform, width, height, border-radius;
+}
+.magnetic-cursor::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: currentColor;
+  opacity: calc(1 - var(--cursor-morph, 0));
+}
+.magnetic-cursor.is-visible { opacity: 1; }
+.magnetic-cursor.is-inverse { color: #fff; }
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .magnetic-cursor { display: none; }
+}
+
+

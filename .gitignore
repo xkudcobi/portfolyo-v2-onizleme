@@ -1,0 +1,12 @@
+node_modules/
+*.wacz
+.DS_Store
+
+# Referans arşivin korunmuş kopyası ve medyası repoya girmez.
+.reference/
+
+# assets/ içinden yalnız bize ait dosyalar yayınlanır.
+assets/*
+!assets/personal/
+!assets/fonts/
+!assets/bizz.png

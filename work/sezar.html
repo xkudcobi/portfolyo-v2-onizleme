@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<base href="../"/>
+<meta charset="utf-8"/>
+<script src="src/motion-policy-20261012.js"></script>
+<meta content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" name="viewport"/>
+<style>
+    html.is-page-arriving::before,
+    html.is-page-leaving::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 9500;
+      background: #ee2c3d;
+      pointer-events: none;
+    }
+  </style>
+<script>
+    try {
+      if (sessionStorage.getItem("effepinna:page-transition") === "pending") {
+        document.documentElement.classList.add("is-page-arriving");
+      }
+    } catch (error) {}
+  </script>
+<title>Sezar — Kudret Polat Coşkun</title>
+<meta content="Efendi Creative'in kurucu ortağıyım. İşletmeler için web siteleri, yönetim panelleri ve otomasyonlar kuruyorum." name="description"/>
+<link href="assets/personal/mark.jpg" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/personal/mark.jpg" rel="icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256" type="image/x-icon"/>
+<link href="assets/personal/mark.jpg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="src/styles.css?v=20261009-touch-zoom-01" rel="stylesheet"/>
+<link href="src/work-pages.css?v=20260929-coherence-01" rel="stylesheet"/>
+<link as="font" crossorigin="" href="assets/fonts/instrument-sans/InstrumentSans-Variable.woff2" rel="preload" type="font/woff2"/>
+<link href="src/typography.css?v=20260928-type-system-01" rel="stylesheet"/>
+<link href="src/menu-navigation.css?v=20261008-touch-05" rel="stylesheet"/>
+<script src="src/typography.js?v=20260922-instrument-sans-01" type="module"></script>
+<link href="src/editorial-grid.css?v=20261002-05" rel="stylesheet"/>
+<link href="src/home-sections.css?v=20261005-news-06" rel="stylesheet"/>
+<link href="src/editorial-layout.css?v=20261002-global-01" rel="stylesheet"/>
+<link href="src/work-archive-editorial.css?v=20261002-01" rel="stylesheet"/>
+<link href="src/work-pairs.css?v=20261007-communis-01" rel="stylesheet"/>
+<link href="src/site-experience.css?v=20261008-responsive-02" rel="stylesheet"/>
+<link href="src/shared-footer.css?v=20261010-media-repair-02" rel="stylesheet"/>
+<link href="src/page-loading.css?v=20261005-01" rel="stylesheet"/>
+<script src="src/page-loading.js?v=20261010-media-repair-02"></script>
+<script defer="" src="src/media-readiness.js?v=20261010-work-article-03"></script>
+<script src="src/navigation-safety.js?v=20261009-touch-zoom-01"></script>
+<link href="src/detail-responsive.css?v=20261008-faces-03" rel="stylesheet"/>
+<link href="src/home-news-covers.css?v=20261009-collage-03" rel="stylesheet"/>
+<meta content="noindex, nofollow" name="robots"/>
+<link href="personal.css" rel="stylesheet"/></head>
+<body class="editorial-2026 work-page site-unified">
+<button aria-controls="pixelMenu" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
+<span></span>
+<span></span>
+</button>
+<div aria-hidden="true" class="pixel-menu" id="pixelMenu">
+<div aria-hidden="true" class="pixel-menu-grid"></div>
+<nav aria-label="Main navigation" class="pixel-menu-nav">
+<a data-menu-home="" href="index.html">Ana sayfa</a>
+<div aria-label="Site language" class="menu-languages" role="group"><span aria-current="true" lang="tr">TR</span></div>
+<a aria-current="page" href="work/index.html">Projeler</a>
+<a class="menu-collaborations" href="index.html#collaborations-title"><span>Ajanslar &amp;</span> <span>markalar</span></a>
+<a href="about/index.html">Hakkımda</a>
+<a href="contact/index.html">İletişim</a>
+<a href="work/index.html">Deneyler</a>
+<a href="https://github.com/xkudcobi">GitHub</a>
+<a aria-label="Effepinna home" class="pixel-menu-home" href="index.html">
+<img alt="" class="menu-home-logo menu-home-logo--red" height="56" src="assets/personal/signature.svg" width="48"/>
+<img alt="" class="menu-home-logo menu-home-logo--white" height="56" src="assets/personal/signature-white.svg" width="48"/>
+</a>
+</nav>
+</div>
+<main aria-labelledby="all-work-title" class="personal-project"><section class="work-detail-intro"><a href="work/index.html">← Tüm projeler</a><p>Yönetim paneli · 2026</p><h1>Sezar</h1><p>Hizmet işletmeleri işlerini çoğu zaman bir Excel dosyası, bir WhatsApp grubu ve birinin hafızasıyla yürütüyor. Sezar bunların hepsini tek bir sade ekrana taşımak için yaptığım yönetim paneli.</p><p class="personal-stack">Next.js 16 / React 19 / TypeScript / PostgreSQL</p><a class="editorial-link" href="https://sezars.com" rel="noopener noreferrer" target="_blank">Canlı site ↗</a></section><img alt="Sezar" class="work-detail-media" src="assets/personal/sezar.svg"/><section class="personal-project-section"><h2>Sorun</h2><p>Müzik okulları, spor kulüpleri, dans stüdyoları ve atölyeler aynı dertleri yaşıyor: kim hangi derse geldi, kimin ödemesi gecikti, eğitmene bu ay ne kadar hakediş çıkıyor? Bu soruların cevabı genelde üç farklı yerde duruyor.</p></section><section class="personal-project-section"><h2>Ne yapıyor</h2><p>Öğrenci kayıtları, haftalık takvim, yoklama, tahsilat ve eğitmen hakedişleri tek panelde. İşletme ilk girişte sektörünü seçiyor; branşlar ve terimler o sektörün şablonundan geliyor, sonra her şey Ayarlar'dan değiştirilebiliyor.</p><p>Veriler yurt içinde tutuluyor; KVKK baştan tasarımın parçası.</p></section><section class="personal-project-section"><h2>Sezar karakteri</h2><p>Panelin sağ alt köşesinde Sezar adında küçük bir yardımcı duruyor. Yeni işletmeyi karşılıyor, kurulumu birkaç soruyla tamamlatıyor, ekranı tanıtıyor ve sonra köşesine çekilip istendiğinde yardım ediyor.</p><p>Sezar bir yapay zekâ değil: bütün konuşmaları önceden yazılmış senaryolardan geliyor ve hiçbir dış servise veri gitmiyor. Amacım teknik olmayan birinin paneli kimseye sormadan kurabilmesiydi.</p></section></main>
+<footer class="site-footer" id="contact">
+<div aria-hidden="true" class="footer-rule footer-rule-top"></div>
+<div class="footer-services-block">
+<p class="footer-name"><span class="notranslate" translate="no">Kudret Coşkun</span></p>
+<ul aria-label="Services" class="footer-services">
+<li>Ürün geliştirme</li>
+<li>Web tasarım</li><li>Yönetim panelleri</li><li>Otomasyon</li>
+<li>Yapay zekâ entegrasyonu</li>
+</ul>
+</div>
+<figure class="footer-figure">
+<div aria-hidden="true" class="footer-ragdoll-scene" data-footer-ragdoll=""></div>
+</figure>
+<div class="footer-based">
+<div class="footer-based-copy">
+<p><strong>Konum</strong></p>
+<p>Ankara, Türkiye</p>
+<p>Efendi Creative</p>
+</div>
+</div>
+<img alt="Kudret Coşkun signature" class="footer-signature" decoding="async" loading="lazy" src="assets/personal/signature.svg"/>
+<div aria-hidden="true" class="footer-rule footer-rule-bottom"></div>
+<div class="footer-links">
+<p class="footer-info">Kudret Polat Coşkun · Ankara</p><p><strong>İletişim:</strong></p>
+<a href="mailto:kudretpolatcoskun@gmail.com">kudretpolatcoskun@gmail.com</a>
+<nav aria-label="Social links" class="footer-social"><a href="https://github.com/xkudcobi" rel="noopener noreferrer" target="_blank">GitHub</a></nav>
+<a class="footer-email" href="mailto:kudretpolatcoskun@gmail.com">kudretpolatcoskun@gmail.com</a>
+</div>
+<div aria-hidden="true" class="footer-red-strip"></div>
+</footer>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="src/footer-ragdoll-head-safe-20261011.js" type="module"></script>
+<script src="src/work-pages.js?v=20261009-brand-01" type="module"></script>
+<script src="src/editorial-motion.js?v=20261009-performance-02" type="module"></script>
+<script src="src/site-experience.js?v=20261125-honorable-01" type="module"></script>
+<script src="src/work-pairs.js?v=20261009-retain-01" type="module"></script>
+<script defer="True" src="personal.js"></script></body>
+</html>
