@@ -1,8 +1,8 @@
 import { initLanguageRouting } from './language-routing.js?v=20261009-launch-01';
 import { initBrandNameProtection } from './brand-name.js?v=20261009-01';
 
-const RED = "#ee2c3d";
-const WHITE = "#ffffff";
+const INK = "var(--brand-ink)";
+const PAPER = "var(--brand-paper)";
 
 const parseRgb = (value) => {
   const match = value.match(/rgba?\(([^)]+)\)/i);
@@ -16,9 +16,14 @@ const parseRgb = (value) => {
   };
 };
 
+const linearChannel = value => {
+  const channel = value / 255;
+  return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+};
+
 const foregroundFor = ({ red, green, blue }) => {
-  const luminance = (0.2126 * red + 0.7152 * green + 0.0722 * blue) / 255;
-  return luminance < 0.58 ? WHITE : RED;
+  const luminance = 0.2126 * linearChannel(red) + 0.7152 * linearChannel(green) + 0.0722 * linearChannel(blue);
+  return luminance < 0.18 ? PAPER : INK;
 };
 
 export function initLanguageSwitcher() {
@@ -48,7 +53,7 @@ export function initLanguageSwitcher() {
     shopLink.append(redIcon, whiteIcon);
     document.body.append(shopLink);
     const bodyBackground = parseRgb(getComputedStyle(document.body).backgroundColor);
-    shopLink.dataset.theme = foregroundFor(bodyBackground || { red: 255, green: 255, blue: 255 }) === WHITE ? "inverse" : "default";
+    shopLink.dataset.theme = bodyBackground && foregroundFor(bodyBackground) === PAPER ? "inverse" : "default";
   }
   const switcher = document.querySelector(".menu-languages");
   const menuToggle = document.querySelector(".menu-toggle");
@@ -79,7 +84,7 @@ export function initLanguageSwitcher() {
       }
     }
 
-    return RED;
+    return INK;
   };
 
   const updateColor = () => {
@@ -87,12 +92,12 @@ export function initLanguageSwitcher() {
 
     if (document.body.classList.contains("is-menu-open")) {
       const menuForeground = getComputedStyle(document.body).getPropertyValue("--menu-foreground").trim();
-      switcher.style.setProperty("--language-switcher-color", menuForeground || WHITE);
+      switcher.style.setProperty("--language-switcher-color", menuForeground || PAPER);
       return;
     }
 
     switcher.style.setProperty("--language-switcher-color", foregroundUnder(switcher));
-    shopLink.dataset.theme = foregroundUnder(shopLink) === WHITE ? "inverse" : "default";
+    shopLink.dataset.theme = foregroundUnder(shopLink) === PAPER ? "inverse" : "default";
   };
 
   const requestUpdate = () => {

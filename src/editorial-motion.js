@@ -217,7 +217,8 @@ function drawnStatement() {
     canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     strokeWidth = parseFloat(getComputedStyle(path).strokeWidth);
     gradient = ctx.createLinearGradient(0, 0, 0, height);
-    gradient.addColorStop(0, '#0a0a0a'); gradient.addColorStop(.14, '#0a0a0a'); gradient.addColorStop(.3, '#ef233c'); gradient.addColorStop(1, '#ef233c');
+    const red = getComputedStyle(document.documentElement).getPropertyValue('--brand-red').trim();
+    gradient.addColorStop(0, '#0a0a0a'); gradient.addColorStop(.14, '#0a0a0a'); gradient.addColorStop(.3, red); gradient.addColorStop(1, red);
     geometry = new Path2D(); total = 0;
     points.forEach((p, i) => {
       const x = p.x * width / 1440, y = p.y * height / 1320;

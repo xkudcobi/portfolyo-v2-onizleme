@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --red: #ef233c;
+  --red: var(--brand-red);
   --paper: #f3f2ef;
   --ink: #0a0a0a;
 }
@@ -41,24 +41,24 @@ body {
 }
 
 body {
-  --menu-background: #ee2c3d;
+  --menu-background: var(--brand-red);
   --menu-foreground: #fff;
-  --menu-pixel-color: #ee2c3d;
-  --menu-button-background: #ee2c3d;
+  --menu-pixel-color: var(--brand-red);
+  --menu-button-background: var(--brand-red);
   --menu-button-foreground: #fff;
   --menu-button-open-background: #fff;
-  --menu-button-open-foreground: #ee2c3d;
+  --menu-button-open-foreground: var(--brand-red);
   background: #fff;
   color: var(--red);
 }
 
 body[data-menu-theme="inverse"] {
   --menu-background: #fff;
-  --menu-foreground: #ee2c3d;
+  --menu-foreground: var(--brand-red);
   --menu-pixel-color: #fff;
   --menu-button-background: #fff;
-  --menu-button-foreground: #ee2c3d;
-  --menu-button-open-background: #ee2c3d;
+  --menu-button-foreground: var(--brand-red);
+  --menu-button-open-background: var(--brand-red);
   --menu-button-open-foreground: #fff;
 }
 
@@ -76,14 +76,14 @@ html.is-page-leaving::before {
   position: fixed;
   inset: 0;
   z-index: 9500;
-  background: #ee2c3d;
+  background: var(--brand-red);
   pointer-events: none;
 }
 
 html.is-page-transitioning body,
 html.is-page-revealing body {
-  --menu-background: #ee2c3d;
-  --menu-pixel-color: #ee2c3d;
+  --menu-background: var(--brand-red);
+  --menu-pixel-color: var(--brand-red);
 }
 
 html.is-page-arriving .menu-toggle,
@@ -394,7 +394,7 @@ canvas {
   width: 108px;
   height: 108px;
   overflow: visible;
-  color: #ee2c3d;
+  color: var(--brand-red);
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -918,9 +918,9 @@ canvas {
   z-index: 2;
   height: 44px;
   background:
-    linear-gradient(to bottom, var(--red) 0 15px, rgba(238, 44, 61, .18) 15px 22px, transparent 100%),
-    radial-gradient(circle at 2px 21px, rgba(238, 44, 61, .52) 0 .55px, transparent .8px) 0 0 / 5px 5px repeat,
-    radial-gradient(circle at 4px 28px, rgba(238, 44, 61, .34) 0 .45px, transparent .7px) 0 0 / 7px 6px repeat;
+    linear-gradient(to bottom, var(--red) 0 15px, rgb(var(--brand-red-rgb) / .18) 15px 22px, transparent 100%),
+    radial-gradient(circle at 2px 21px, rgb(var(--brand-red-rgb) / .52) 0 .55px, transparent .8px) 0 0 / 5px 5px repeat,
+    radial-gradient(circle at 4px 28px, rgb(var(--brand-red-rgb) / .34) 0 .45px, transparent .7px) 0 0 / 7px 6px repeat;
   pointer-events: none;
 }
 
@@ -1079,7 +1079,7 @@ canvas {
 }
 
 .home-blog {
-  --red: #ee2c3d;
+  --red: var(--brand-red);
   position: relative;
   z-index: 2;
   isolation: isolate;
@@ -1087,7 +1087,7 @@ canvas {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   background: var(--red);
   color: #fff;
-  box-shadow: 0 24px 34px -24px rgba(238, 44, 61, .62);
+  box-shadow: 0 24px 34px -24px rgb(var(--brand-red-rgb) / .62);
 }
 
 .home-blog__gallery {

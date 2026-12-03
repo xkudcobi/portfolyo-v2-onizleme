@@ -1,16 +1,4 @@
-@font-face {
-  font-family: "Instrument Sans";
-  src: url("../assets/fonts/instrument-sans/InstrumentSans-Variable.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
-  --font-text: "Instrument Sans", Arial, Helvetica, sans-serif;
-  --weight-text: 400;
-  --weight-label: 500;
-  --weight-heading: 700;
   --type-display: 6rem;
   --leading-display: 6.25rem;
   --type-page: 4rem;

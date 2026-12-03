@@ -1,0 +1,16 @@
+:root {
+  --brand-ink: #171719;
+  --brand-red: #E20015;
+  --brand-red-rgb: 226 0 21;
+  --brand-paper: #F4F1E9;
+  --brand-white: #F5F5F5;
+  --brand-orange: #FF4809;
+  --font-text: "Helvetica Neue", "Helvetica Neue LT Std", "Helvetica Neue LT Pro", Helvetica, Arial, sans-serif;
+  --weight-light: 300;
+  --weight-text: 400;
+  --weight-label: 500;
+  --weight-heading: 700;
+
+  /* The shared GitHub canvas reads this token for its terminal view. */
+  --font-geist-mono: var(--font-text);
+}

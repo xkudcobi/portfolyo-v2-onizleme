@@ -14,3 +14,138 @@
 .editorial-2026 .editorial-signoff .news-face > img { filter: none; }
 .editorial-2026 .news-face .eye-overlay { height: 100%; }
 .editorial-2026 .eye-track .eye-pupil-svg { fill: #221b18; }
+
+.editorial-2026 .manifesto-copy__body,
+.editorial-2026 .work-page-intro > p {
+  font-weight: var(--weight-light);
+}
+
+.editorial-2026 .work-copy .work-year,
+.editorial-2026 .contact-field label,
+.editorial-2026 .hero-roles {
+  font-weight: var(--weight-label);
+  letter-spacing: .012em;
+}
+
+body.site-unified {
+  --ink: var(--brand-ink);
+  --paper: var(--brand-paper);
+  --site-surface: var(--paper);
+  --site-text: var(--ink);
+  --menu-background: var(--ink);
+  --menu-foreground: var(--paper);
+  --menu-pixel-color: var(--ink);
+  --menu-button-background: var(--brand-red);
+  --menu-button-foreground: var(--paper);
+  --menu-button-open-background: var(--paper);
+  --menu-button-open-foreground: var(--ink);
+  background: var(--site-surface);
+  color: var(--site-text);
+}
+
+body.site-unified.about-page {
+  --about-red: var(--ink);
+  --site-surface: var(--ink);
+  --site-text: var(--paper);
+  --menu-button-background: var(--paper);
+  --menu-button-foreground: var(--ink);
+}
+
+body.site-unified.contact-page {
+  --site-surface: var(--brand-orange);
+  --menu-button-background: var(--ink);
+}
+
+body.site-unified a {
+  color: inherit;
+}
+
+.editorial-2026.site-unified :is(.hero, .manifesto, .work, .work-row, .editorial-services, .editorial-collaborations, .work-page-header, .work-archive, .personal-project) {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.home-page.site-unified .work.has-work-motion .home-work-band,
+.home-page.site-unified .work.has-work-motion .home-work-band::before {
+  background: var(--paper);
+}
+
+.site-unified .home-opening .hero-aside,
+.site-unified :is(.hero-roles, .manifesto-copy, .work-card) {
+  color: var(--ink);
+}
+
+.site-unified .phys-letter,
+.editorial-2026.site-unified .editorial-signoff > span {
+  color: inherit;
+  font-family: var(--font-text);
+  font-weight: var(--weight-heading);
+}
+
+.editorial-2026.site-unified .home-blog {
+  background: var(--brand-red);
+  color: var(--brand-white);
+}
+
+.editorial-2026.site-unified .home-blog > h2,
+.editorial-2026.site-unified .home-blog__featured-copy h3,
+.editorial-2026.site-unified .home-blog .editorial-signoff,
+.site-unified .home-blog .news-letter {
+  color: var(--ink);
+}
+
+.site-unified .home-blog__featured-link {
+  background: var(--paper);
+}
+
+.site-unified .about-signoff .news-face {
+  background: var(--paper);
+}
+
+.site-unified .contact-header {
+  position: absolute;
+  z-index: 3;
+}
+
+.site-unified .contact-main,
+.editorial-2026.site-unified .contact-form-section {
+  background: var(--site-surface);
+  color: var(--site-text);
+}
+
+.site-unified .contact-field :is(input, select, textarea) {
+  color: inherit;
+  border-color: currentColor;
+}
+
+.site-unified.contact-page :is(.contact-directory, .contact-write) {
+  border-color: currentColor;
+}
+
+.editorial-2026.site-unified .contact-form button {
+  color: var(--paper);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.editorial-2026.site-unified .contact-form button:is(:hover, :focus-visible) {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.site-unified .site-footer {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.site-unified .site-footer .footer-links a {
+  color: inherit;
+}
+
+body.site-unified .menu-home-logo--red {
+  display: none;
+}
+
+body.site-unified .menu-home-logo--white {
+  display: block;
+}

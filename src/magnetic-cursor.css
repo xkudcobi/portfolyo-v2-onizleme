@@ -6,7 +6,7 @@
   height: 12px;
   box-sizing: border-box;
   border-radius: 50%;
-  color: #ee2c3d;
+  color: var(--brand-red);
   border: 1.5px solid currentColor;
   pointer-events: none;
   z-index: 2147483647;

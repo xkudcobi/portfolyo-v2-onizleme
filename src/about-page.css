@@ -1,5 +1,5 @@
 .about-page {
-  --about-red: #ee2c3d;
+  --about-red: var(--brand-red);
   --about-gutter: clamp(28px, 3vw, 60px);
   --about-gap: 24px;
   --about-reading-gap: clamp(48px, 6vw, 120px);

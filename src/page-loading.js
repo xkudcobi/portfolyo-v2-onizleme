@@ -121,7 +121,7 @@
     mount();
     const images = [...document.images].filter(image => !image.closest('.content-loader,.pixel-menu') && (inOpening(image) || window.EffepinnaMedia?.initialImages.includes(image))).slice(0, 16);
     for (const image of images) {image.loading = 'eager'; image.fetchPriority = 'high'; track(imageReady(image));}
-    if (document.fonts) track(document.fonts.load('700 1rem "Instrument Sans"'));
+    if (document.fonts) track(document.fonts.ready);
     const videos = [...document.querySelectorAll('video')];
     videos.filter(inOpening).forEach(video => track(openingVideo(video)));
     // Gallery films outside the opening do not compete with its images and fonts.

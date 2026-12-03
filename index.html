@@ -13,7 +13,7 @@
       position: fixed;
       inset: 0;
       z-index: 9500;
-      background: #ee2c3d;
+      background: var(--brand-red, #E20015);
       pointer-events: none;
     }
   </style>
@@ -30,8 +30,8 @@
 <link href="assets/personal/mark.jpg" rel="icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256" type="image/x-icon"/>
 <link href="assets/personal/mark.jpg" rel="apple-touch-icon" sizes="180x180"/>
 <link href="src/home-styles.css?v=20261009-performance-02" rel="stylesheet"/>
-<link as="font" crossorigin="" href="assets/fonts/instrument-sans/InstrumentSans-Variable.woff2" rel="preload" type="font/woff2"/>
-<script src="src/typography.js?v=20260922-instrument-sans-01" type="module"></script>
+<link href="src/brand.css?v=20261203-poster" rel="stylesheet"/>
+<script src="src/typography.js?v=20261203-helvetica" type="module"></script>
 <script src="src/page-loading-home-work-20261011.js"></script>
 <script defer="" src="src/media-readiness.js?v=20261010-work-article-03"></script>
 <script src="src/navigation-safety-home-work-20261011.js"></script>
@@ -69,7 +69,7 @@
 <div class="notranslate" id="letters" translate="no"></div>
 <canvas id="stage"></canvas>
 <div aria-hidden="true" class="object-layer" id="objectLayer"></div>
-<img alt="" aria-hidden="true" class="ragdoll-head" id="ragdollHead" src="assets/personal/karakter/ragdoll/testa-animata.gif"/>
+<img alt="" aria-hidden="true" class="ragdoll-head" id="ragdollHead" src="assets/personal/karakter/ragdoll/testa.webp"/>
 <svg aria-hidden="true" class="ragdoll-cursor-hint" focusable="false" id="ragdollCursorHint" viewbox="0 0 108 108">
 <defs>
 <path d="M54 8a46 46 0 1 1 0 92a46 46 0 1 1 0-92" id="ragdollCursorHintPath"></path>
@@ -103,7 +103,7 @@
 </header>
 <div class="hero-aside">
 <a aria-label="Available for freelance collaborations. Get in touch" class="hero-availability" href="contact/index.html">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/personal/karakter/rozet.svg"/><img alt="" class="hero-doodle" src="assets/personal/karakter/doodle_teste.webp"/></picture>
+<picture><img alt="" class="hero-doodle" width="520" height="520" src="assets/personal/karakter/hand-drawn-badge.webp"/></picture>
 <svg aria-hidden="true" class="hero-availability__ring" viewbox="0 0 200 200">
 <defs>
 <path d="M100,16 a84,84 0 1,1 0,168 a84,84 0 1,1 0,-168" id="availability-circle"></path>
@@ -152,8 +152,8 @@
 <lineargradient id="manifesto-path-gradient" x1="0%" x2="0%" y1="0%" y2="100%">
 <stop offset="0%" stop-color="#0a0a0a"></stop>
 <stop offset="14%" stop-color="#0a0a0a"></stop>
-<stop offset="30%" stop-color="#ef233c"></stop>
-<stop offset="100%" stop-color="#ef233c"></stop>
+<stop offset="30%" stop-color="var(--brand-red)"></stop>
+<stop offset="100%" stop-color="var(--brand-red)"></stop>
 </lineargradient>
 <filter height="116%" id="manifesto-path-roughen" width="116%" x="-8%" y="-8%">
 <feturbulence basefrequency="0.9" numoctaves="2" result="noise" seed="7" type="fractalNoise"></feturbulence>
@@ -195,7 +195,7 @@
 <article class="work-row">
 <div class="work-copy"><h3 data-scroll-copy="">Flow</h3><div class="work-meta"><p class="work-year">2026</p><p class="work-role">Restoran yönetim sistemi</p></div></div>
 <figure class="work-media">
-<a aria-label="Flow projesini incele" class="work-media-link" href="work/flow.html" style="--work-hover-color: #ee2c3d">
+<a aria-label="Flow projesini incele" class="work-media-link" href="work/flow.html" style="--work-hover-color: var(--brand-red)">
 <img alt="Flow" aria-hidden="true" data-work-preview-frame="" decoding="async" fetchpriority="high" height="592" loading="eager" src="assets/personal/flow.svg" width="1001"/>
 <span aria-hidden="true" class="work-hover-tint"></span>
 <img alt="Flow" aria-hidden="true" class="work-hover-logo" decoding="async" loading="lazy" src="assets/personal/flow-logo.svg"/>
@@ -223,24 +223,7 @@
 </figure>
 </article>
 </section>
-<div class="portfolio-star" data-portfolio-star aria-hidden="true">
-  <svg class="portfolio-star__art" viewBox="-8 -8 116 116" focusable="false">
-    <defs>
-      <path id="portfolio-star-shape" d="M43 0h14v33l24-24 10 10-24 24h33v14H67l24 24-10 10-24-24v33H43V67L19 91 9 81l24-24H0V43h33L9 19 19 9l24 24z"/>
-      <filter id="portfolio-star-relief" x="-15%" y="-15%" width="130%" height="130%">
-        <feGaussianBlur in="SourceAlpha" stdDeviation="1.65" result="blur"/>
-        <feOffset in="blur" dx="1.8" dy="2.4" result="offset"/>
-        <feComposite in="SourceAlpha" in2="offset" operator="out" result="edge"/>
-        <feFlood flood-color="#76615c" flood-opacity=".46" result="shade"/>
-        <feComposite in="shade" in2="edge" operator="in" result="inside"/>
-        <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="inside"/></feMerge>
-      </filter>
-    </defs>
-    <use class="portfolio-star__relief" href="#portfolio-star-shape" filter="url(#portfolio-star-relief)"/>
-    <use class="portfolio-star__flat" href="#portfolio-star-shape"/>
-  </svg>
-</div>
-<section aria-labelledby="services-title" class="editorial-services editorial-grid"><h2 data-scroll-copy="" id="services-title">Hizmetler</h2><p class="services-copy" data-scroll-copy="">Fikirden yayına: işletmenin ihtiyacını anlayıp web siteleri, paneller ve dijital araçlar geliştiriyorum. Tasarımı ve yazılımı aynı hedef etrafında birleştiriyorum.</p><div class="services-detail-grid"><div class="services-list"><div aria-hidden="true" class="editorial-curve editorial-curve--vertical" data-editorial-curve=""><svg preserveaspectratio="none" viewbox="0 0 100 96"><path d="M 0 48 Q 50 48 100 48"></path></svg></div><ul><li data-scroll-copy="">Ürün geliştirme</li><li data-scroll-copy="">Web tasarım</li><li data-scroll-copy="">Yönetim panelleri</li><li data-scroll-copy="">Otomasyon</li><li data-scroll-copy="">Yapay zekâ entegrasyonu</li></ul></div><a aria-label="Available for freelance collaborations. Write to me" class="services-mark hero-availability" data-scroll-media="" href="contact/index.html#scrivimi"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/personal/karakter/rozet.svg"/><img alt="" decoding="async" loading="lazy" src="assets/personal/karakter/doodle_teste.webp"/></picture><svg aria-hidden="true" class="hero-availability__ring" viewbox="0 0 200 200">
+<section aria-labelledby="services-title" class="editorial-services editorial-grid"><h2 data-scroll-copy="" id="services-title">Hizmetler</h2><p class="services-copy" data-scroll-copy="">Fikirden yayına: işletmenin ihtiyacını anlayıp web siteleri, paneller ve dijital araçlar geliştiriyorum. Tasarımı ve yazılımı aynı hedef etrafında birleştiriyorum.</p><div class="services-detail-grid"><div class="services-list"><div aria-hidden="true" class="editorial-curve editorial-curve--vertical" data-editorial-curve=""><svg preserveaspectratio="none" viewbox="0 0 100 96"><path d="M 0 48 Q 50 48 100 48"></path></svg></div><ul><li data-scroll-copy="">Ürün geliştirme</li><li data-scroll-copy="">Web tasarım</li><li data-scroll-copy="">Yönetim panelleri</li><li data-scroll-copy="">Otomasyon</li><li data-scroll-copy="">Yapay zekâ entegrasyonu</li></ul></div><a aria-label="Available for freelance collaborations. Write to me" class="services-mark hero-availability" data-scroll-media="" href="contact/index.html#scrivimi"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/personal/karakter/rozet.webp"/><img alt="" decoding="async" loading="lazy" src="assets/personal/karakter/doodle_teste.webp"/></picture><svg aria-hidden="true" class="hero-availability__ring" viewbox="0 0 200 200">
 <defs>
 <path d="M100,16 a84,84 0 1,1 0,168 a84,84 0 1,1 0,-168" id="services-availability-circle"></path>
 <mask height="200" id="services-availability-outside" maskunits="userSpaceOnUse" style="mask-type: luminance" width="200" x="0" y="0">
@@ -262,17 +245,7 @@
 <section aria-labelledby="home-blog-title" class="home-blog editorial-grid"><svg aria-hidden="true" class="news-wave" preserveaspectratio="none" viewbox="0 0 1000 120"><path d="M0 120 Q500 120 1000 120 L1000 240 L0 240Z"></path></svg><h2 data-scroll-copy="" id="home-blog-title">Deneyler</h2>
 <a aria-label="bızz" class="home-blog__featured-media" href="work/bizz.html"><img alt="bızz" decoding="async" height="1152" loading="lazy" sizes="(max-width: 760px) 100vw, 100vw" src="assets/personal/projeler/bizz/hero.png" width="2048"/></a>
 <article class="home-blog__featured-copy"><h3 data-scroll-copy="">bızz</h3><p data-scroll-copy="">Web sayfasını renkli bir imleç sürüsüne parça parça yeniden kurdurup tanıtım videosuna çeviren Chrome eklentisi.</p><a aria-label="bızz" class="editorial-link" href="work/bizz.html">Projeyi incele <span aria-hidden="true">→</span></a></article>
-<nav aria-label="Other article previews" class="home-blog__thumbs"><a aria-label="Photobooth" class="home-blog__thumbnail" href="work/photobooth.html"><img alt="Photobooth" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/photobooth.svg" width="1658"/></a><a aria-label="Kuyumcu Pano" class="home-blog__thumbnail" href="work/kuyumcu-pano.html"><img alt="Kuyumcu Pano" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/kuyumcu-pano.svg" width="1658"/></a><a aria-label="GoldBeans" class="home-blog__thumbnail" href="work/goldbeans.html"><img alt="GoldBeans" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/goldbeans.svg" width="1658"/></a><a aria-label="Pocketdesk" class="home-blog__thumbnail" href="work/pocketdesk.html"><img alt="Pocketdesk" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/pocketdesk.svg" width="1658"/></a><a aria-label="Baraka Mimarlık" class="home-blog__thumbnail" href="work/baraka-mimarlik.html"><img alt="Baraka Mimarlık" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/baraka-mimarlik.svg" width="1658"/></a><a aria-label="Yerküre" class="home-blog__thumbnail" href="work/yerkure.html"><img alt="Yerküre" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/yerkure.svg" width="1658"/></a></nav><div class="home-blog__other"><h3 data-scroll-copy="">Diğer projeler</h3><nav aria-label="Other articles" class="home-blog__articles"><a class="home-blog__article" href="work/photobooth.html"><span data-scroll-copy="">Photobooth</span><span class="home-blog__category" data-scroll-copy="">Websitesi</span><span aria-hidden="true">→</span></a><a class="home-blog__article" href="work/kuyumcu-pano.html"><span data-scroll-copy="">Kuyumcu Pano</span><span class="home-blog__category" data-scroll-copy="">Dükkan ekranı</span><span aria-hidden="true">→</span></a><a class="home-blog__article" href="work/goldbeans.html"><span data-scroll-copy="">GoldBeans</span><span class="home-blog__category" data-scroll-copy="">Kafe web sitesi</span><span aria-hidden="true">→</span></a></nav><a class="editorial-link" href="work/index.html">Tüm projeler <span aria-hidden="true">→</span></a></div><div class="editorial-signoff"><span class="news-wordmark notranslate" translate="no">kudret</span><div aria-hidden="true" class="news-face eye-track"><img alt="" decoding="async" loading="lazy" width="632" height="632" src="assets/personal/karakter/profil-taban.png"/><svg class="eye-overlay" focusable="false" viewBox="0 0 632 632" data-eye-travel-x="17" data-eye-travel-y="4.5"><defs><clipPath id="news-eye-clip"><path d="M108 328 Q137 299 177 324 Q141 351 108 328 Z"/></clipPath></defs><ellipse class="eye-pupil-svg" clip-path="url(#news-eye-clip)" cx="140" cy="328" rx="10.4" ry="11.2"/></svg></div></div></section>
-<div class="portfolio-hands" data-portfolio-hands aria-hidden="true">
-  <svg class="portfolio-hands__fallback" viewBox="0 0 1000 310" focusable="false">
-    <defs>
-      <path id="portfolio-hand-outline" d="M-20 80 112 58q46-7 71-22 57-34 121 8l56 42 130 68q19 10 11 22-5 8-21 4l-123-50 38 53q12 17 2 26-10 8-25-9l-49-53 26 60q9 18-3 24-10 5-21-12l-38-58 14 46q5 18-7 22-10 3-18-12l-40-67q-20-5-41-22-22-19-60-15L-20 157z"/>
-    </defs>
-    <use class="portfolio-hands__left" href="#portfolio-hand-outline"/>
-    <g transform="translate(1000 310) scale(-1 -1)"><use class="portfolio-hands__right" href="#portfolio-hand-outline"/></g>
-  </svg>
-  <canvas class="portfolio-hands__canvas"></canvas>
-</div>
+<nav aria-label="Other article previews" class="home-blog__thumbs"><a aria-label="Photobooth" class="home-blog__thumbnail" href="work/photobooth.html"><img alt="Photobooth" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/photobooth.svg" width="1658"/></a><a aria-label="Kuyumcu Pano" class="home-blog__thumbnail" href="work/kuyumcu-pano.html"><img alt="Kuyumcu Pano" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/kuyumcu-pano.svg" width="1658"/></a><a aria-label="GoldBeans" class="home-blog__thumbnail" href="work/goldbeans.html"><img alt="GoldBeans" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/goldbeans.svg" width="1658"/></a><a aria-label="Pocketdesk" class="home-blog__thumbnail" href="work/pocketdesk.html"><img alt="Pocketdesk" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/pocketdesk.svg" width="1658"/></a><a aria-label="Baraka Mimarlık" class="home-blog__thumbnail" href="work/baraka-mimarlik.html"><img alt="Baraka Mimarlık" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/baraka-mimarlik.svg" width="1658"/></a><a aria-label="Yerküre" class="home-blog__thumbnail" href="work/yerkure.html"><img alt="Yerküre" decoding="async" height="2304" loading="lazy" sizes="(max-width: 760px) 28vw, 12vw" src="assets/personal/yerkure.svg" width="1658"/></a></nav><div class="home-blog__other"><h3 data-scroll-copy="">Diğer projeler</h3><nav aria-label="Other articles" class="home-blog__articles"><a class="home-blog__article" href="work/photobooth.html"><span data-scroll-copy="">Photobooth</span><span class="home-blog__category" data-scroll-copy="">Websitesi</span><span aria-hidden="true">→</span></a><a class="home-blog__article" href="work/kuyumcu-pano.html"><span data-scroll-copy="">Kuyumcu Pano</span><span class="home-blog__category" data-scroll-copy="">Dükkan ekranı</span><span aria-hidden="true">→</span></a><a class="home-blog__article" href="work/goldbeans.html"><span data-scroll-copy="">GoldBeans</span><span class="home-blog__category" data-scroll-copy="">Kafe web sitesi</span><span aria-hidden="true">→</span></a></nav><a class="editorial-link" href="work/index.html">Tüm projeler <span aria-hidden="true">→</span></a></div><div class="editorial-signoff"><span class="news-wordmark notranslate" translate="no">kudret</span><div aria-hidden="true" class="news-face eye-track" data-character-portrait="profile"><img alt="" decoding="async" loading="lazy" width="520" height="520" src="assets/personal/karakter/paper-profile.webp"/></div></div></section>
 </main>
 <footer class="site-footer" id="contact">
 <div aria-hidden="true" class="footer-rule footer-rule-top"></div>
@@ -294,7 +267,7 @@
 <p>Efendi Creative</p>
 </div>
 </div>
-<img alt="Kudret Coşkun signature" class="footer-signature" decoding="async" loading="lazy" src="assets/personal/signature.svg"/>
+<img alt="Kudret Coşkun signature" class="footer-signature" decoding="async" loading="lazy" src="assets/personal/signature-white.svg"/>
 <div aria-hidden="true" class="footer-rule footer-rule-bottom"></div>
 <div class="footer-links">
 <p class="footer-info">Kudret Polat Coşkun · Ankara</p><p><strong>İletişim:</strong></p>

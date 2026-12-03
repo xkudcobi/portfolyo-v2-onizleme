@@ -13,7 +13,7 @@
       position: fixed;
       inset: 0;
       z-index: 9500;
-      background: #ee2c3d;
+      background: var(--brand-red, #E20015);
       pointer-events: none;
     }
   </style>
@@ -31,10 +31,10 @@
 <link href="assets/personal/mark.jpg" rel="apple-touch-icon" sizes="180x180"/>
 <link href="src/styles.css?v=20261009-touch-zoom-01" rel="stylesheet"/>
 <link href="src/contact-page.css?v=20260929-coherence-01" rel="stylesheet"/>
-<link as="font" crossorigin="" href="assets/fonts/instrument-sans/InstrumentSans-Variable.woff2" rel="preload" type="font/woff2"/>
+<link href="src/brand.css?v=20261203-poster" rel="stylesheet"/>
 <link href="src/typography.css?v=20260928-type-system-01" rel="stylesheet"/>
 <link href="src/menu-navigation.css?v=20261008-touch-05" rel="stylesheet"/>
-<script src="src/typography.js?v=20260922-instrument-sans-01" type="module"></script>
+<script src="src/typography.js?v=20261203-helvetica" type="module"></script>
 <link href="src/editorial-grid.css?v=20261002-05" rel="stylesheet"/>
 <link href="src/editorial-layout.css?v=20261002-global-01" rel="stylesheet"/>
 <link href="src/site-experience.css?v=20261008-responsive-02" rel="stylesheet"/>
@@ -71,7 +71,7 @@
 </div>
 <header class="contact-header">
 <a aria-label="Fabio Pinna home" class="contact-logo" href="index.html">
-<img alt="Kudret Polat Coşkun" src="assets/personal/signature-white.svg"/>
+<img alt="Kudret Polat Coşkun" src="assets/personal/signature.svg"/>
 </a>
 </header>
 <main class="contact-main">
@@ -88,8 +88,8 @@
 <p id="contact-form-preview">Form, mesajını e-posta uygulamanda taslak olarak açar. Göndermeden önce gözden geçirebilirsin.</p>
 <p>Aklındaki işi, hedeflerini ve zamanlamayı kısaca anlatman yeterli.</p>
 </div>
-<div aria-hidden="true" class="contact-face eye-track">
-<img alt="" decoding="async" loading="lazy" width="632" height="632" src="assets/personal/karakter/profil-taban.png"/><svg class="eye-overlay" focusable="false" viewBox="0 0 632 632" data-eye-travel-x="17" data-eye-travel-y="4.5"><defs><clipPath id="contact-eye-clip"><path d="M108 328 Q137 299 177 324 Q141 351 108 328 Z"/></clipPath></defs><ellipse class="eye-pupil-svg" clip-path="url(#contact-eye-clip)" cx="140" cy="328" rx="10.4" ry="11.2"/></svg>
+<div aria-hidden="true" class="contact-face eye-track" data-character-portrait="">
+<img alt="" decoding="async" loading="lazy" width="520" height="520" src="assets/personal/karakter/rozet.webp"/>
 </div>
 </div>
 <form action="mailto:kudretpolatcoskun@gmail.com" aria-describedby="contact-form-preview" class="contact-form" id="personal-contact">
@@ -129,7 +129,7 @@
 <p aria-live="polite" class="contact-form-status" data-form-status="" id="personal-form-status" role="status"></p>
 </form>
 </section>
-<div class="editorial-signoff contact-signoff"><span class="contact-wordmark"><span class="notranslate" translate="no">kudret</span></span><div aria-hidden="true" class="news-face eye-track"><img alt="" decoding="async" loading="lazy" width="632" height="632" src="assets/personal/karakter/profil-taban.png"/><svg class="eye-overlay" focusable="false" viewBox="0 0 632 632" data-eye-travel-x="17" data-eye-travel-y="4.5"><defs><clipPath id="contact-signoff-eye-clip"><path d="M108 328 Q137 299 177 324 Q141 351 108 328 Z"/></clipPath></defs><ellipse class="eye-pupil-svg" clip-path="url(#contact-signoff-eye-clip)" cx="140" cy="328" rx="10.4" ry="11.2"/></svg></div></div>
+<div class="editorial-signoff contact-signoff"><span class="contact-wordmark"><span class="notranslate" translate="no">kudret</span></span><div aria-hidden="true" class="news-face eye-track" data-character-portrait="profile"><img alt="" decoding="async" loading="lazy" width="520" height="520" src="assets/personal/karakter/paper-profile.webp"/></div></div>
 </main>
 <footer class="site-footer" id="contact-footer">
 <div aria-hidden="true" class="footer-rule footer-rule-top"></div>
@@ -151,7 +151,7 @@
 <p>Efendi Creative</p>
 </div>
 </div>
-<img alt="Kudret Coşkun signature" class="footer-signature" decoding="async" loading="lazy" src="assets/personal/signature.svg"/>
+<img alt="Kudret Coşkun signature" class="footer-signature" decoding="async" loading="lazy" src="assets/personal/signature-white.svg"/>
 <div aria-hidden="true" class="footer-rule footer-rule-bottom"></div>
 <div class="footer-links">
 <p class="footer-info">Kudret Polat Coşkun · Ankara</p><p><strong>İletişim:</strong></p>

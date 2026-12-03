@@ -6,16 +6,16 @@ import { createRagdollTouchSurface } from './ragdoll-touch.js?v=20261008-02';
 import {
   CHARACTER_SIZE as SOURCE_SIZE,
   CHARACTER_POINTS as SOURCE_POINTS,
-  CHARACTER_PARTS,
+  CHARACTER_PARTS as PARTS,
   CHARACTER_FACES,
   characterDistance
 } from './character-rig.js';
 
 initLanguageSwitcher();
 
+const brandRedRgb = getComputedStyle(document.documentElement).getPropertyValue('--brand-red-rgb').trim();
 const HEAD_IDLE_SRC = CHARACTER_FACES.idleAnimation;
 const HEAD_HIT_SRC = CHARACTER_FACES.impact;
-const PARTS = {...CHARACTER_PARTS, head: {...CHARACTER_PARTS.head, src: HEAD_IDLE_SRC}};
 const CONSTRAINTS = [
   ["neck", "pelvis", 0.995],
   ["shoulderL", "shoulderR", 0.995],
@@ -75,13 +75,11 @@ const OBJECT_SOURCES=[
   {src:"assets/personal/object-graphic-tablet.svg",size:0.7,desktopSize:0.4},
   {src:"assets/personal/object-tablet-pen.svg",size:0.38,desktopSize:0.32}
 ];
-if(headElement)headElement.src=HEAD_IDLE_SRC;
-
 const coarsePointer=window.matchMedia('(any-pointer: coarse)');
 let DPR=Math.min(window.devicePixelRatio||1,coarsePointer.matches?1.5:2);
 let pts={}, scale=1, offset={x:0,y:0}, active=false, dragging=null, draggingObject=null, dragOffset={x:0,y:0}, objectDragOffset={x:0,y:0};
 let pointer={x:0,y:0,down:false}, letters=[], sprites={}, spriteMasks={}, settleCounter=0;
-let headHitSprite=null, headHitUntil=0, headCurrentSrc=HEAD_IDLE_SRC;
+let headHitSprite=null, headHitUntil=0, headCurrentSrc=CHARACTER_FACES.normal;
 let ragdollHint={
   x:0,
   y:0,
@@ -1001,7 +999,7 @@ document.getElementById("objectBtn").onclick=()=>prepareObjectSprites().then(dro
 window.addEventListener("keydown",e=>{const k=e.key.toLowerCase();if(k==="r")resetAll();});
 window.addEventListener("resize",resize);
 
-const wordmarkFontReady=document.fonts.load('700 1rem "Instrument Sans"','effepinna').catch(()=>[]);
+const wordmarkFontReady=document.fonts.ready;
 wordmarkFontReady.then(refreshLetterMetrics);
 const initialFontReady=Promise.race([wordmarkFontReady,new Promise(resolve=>setTimeout(resolve,1800))]);
 const openingHeroReady=Promise.all([loadSprites(),initialFontReady]).then(()=>{
@@ -1408,9 +1406,9 @@ if(audiencesSection){
     paintCtx.globalCompositeOperation="source-over";
     paintCtx.filter="blur(16px)";
     const gradient=paintCtx.createRadialGradient(x,y,0,x,y,radius);
-    gradient.addColorStop(0,"rgba(238,44,61,.18)");
-    gradient.addColorStop(.48,"rgba(238,44,61,.09)");
-    gradient.addColorStop(1,"rgba(238,44,61,0)");
+    gradient.addColorStop(0,`rgb(${brandRedRgb} / .18)`);
+    gradient.addColorStop(.48,`rgb(${brandRedRgb} / .09)`);
+    gradient.addColorStop(1,`rgb(${brandRedRgb} / 0)`);
     paintCtx.fillStyle=gradient;
     paintCtx.beginPath();
     paintCtx.ellipse(x,y,radius*scaleX,radius*scaleY,rotation,0,Math.PI*2);
@@ -1418,8 +1416,8 @@ if(audiencesSection){
 
     paintCtx.filter="blur(8px)";
     const core=paintCtx.createRadialGradient(x,y,0,x,y,radius*.45);
-    core.addColorStop(0,"rgba(238,44,61,.2)");
-    core.addColorStop(1,"rgba(238,44,61,0)");
+    core.addColorStop(0,`rgb(${brandRedRgb} / .2)`);
+    core.addColorStop(1,`rgb(${brandRedRgb} / 0)`);
     paintCtx.fillStyle=core;
     paintCtx.beginPath();
     paintCtx.ellipse(x,y,radius*.55,radius*.34,rotation+.4,0,Math.PI*2);

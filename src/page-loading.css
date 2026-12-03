@@ -4,7 +4,7 @@ html.is-content-loading::after {
   position: fixed;
   inset: 0;
   z-index: 9998;
-  background: #ee2c3d;
+  background: var(--brand-red);
   pointer-events: none;
 }
 html.is-content-loading[data-loading-theme="light"]::after { background: #fff; }
@@ -17,13 +17,13 @@ html.is-content-loading .site-loader.content-loader { display: block; }
   inset: 0;
   z-index: 10000;
   overflow: hidden;
-  background: #ee2c3d;
+  background: var(--brand-red);
   color: #fff;
   opacity: 1;
   transition: opacity 180ms ease-out;
   pointer-events: auto;
 }
-.content-loader[data-theme="light"] { background: #fff; color: #ee2c3d; }
+.content-loader[data-theme="light"] { background: #fff; color: var(--brand-red); }
 .content-loader.is-dismissing { opacity: 0; }
 .content-loader__wheel {
   position: absolute;
@@ -41,7 +41,7 @@ html.is-content-loading .site-loader.content-loader { display: block; }
   height: 100%;
   overflow: visible;
   fill: currentColor;
-  font-family: "Instrument Sans", Arial, sans-serif;
+  font-family: var(--font-text);
   font-size: 20px;
   font-weight: 500;
   animation: loading-ring-spin 8s linear infinite;

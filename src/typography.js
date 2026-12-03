@@ -1,5 +1,3 @@
-export const typographyReady = document.fonts.load('700 1rem "Instrument Sans"', 'effepinna').catch(() => []);
-
 const footer = document.querySelector('.site-footer');
 let layoutFrame = 0;
 let previousLayout = '';
@@ -23,10 +21,6 @@ function requestTypographyLayout() {
   if (!layoutFrame) layoutFrame = requestAnimationFrame(updateTypographyLayout);
 }
 
-typographyReady.then(faces => {
-  document.documentElement.dataset.fontStatus = faces.length ? 'instrument-sans' : 'fallback';
-  requestTypographyLayout();
-});
 document.fonts.ready.then(requestTypographyLayout);
 window.addEventListener('resize', requestTypographyLayout);
 window.addEventListener('load', requestTypographyLayout, { once: true });

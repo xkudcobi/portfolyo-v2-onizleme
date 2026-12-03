@@ -2,15 +2,16 @@ import { createRagdollTouchSurface } from './ragdoll-touch.js?v=20261008-02';
 import {
   CHARACTER_SIZE as SOURCE_SIZE,
   CHARACTER_POINTS as SOURCE_POINTS,
-  CHARACTER_PARTS,
+  CHARACTER_PARTS as PARTS,
   CHARACTER_FACES,
   characterDistance
 } from './character-rig.js';
 
-const RED = "#ee2c3d";
+const brand = getComputedStyle(document.documentElement);
+const RED = brand.getPropertyValue("--brand-red").trim();
+const INK = brand.getPropertyValue("--brand-ink").trim();
 const HEAD_IDLE_URL = CHARACTER_FACES.idleAnimation;
 const HEAD_HIT_URL = CHARACTER_FACES.impact;
-const PARTS = {...CHARACTER_PARTS, head: {...CHARACTER_PARTS.head, src: HEAD_IDLE_URL}};
 const TORSO_HALF_WIDTH = characterDistance("shoulderL", "shoulderR") * (110 / 278);
 
 const CONSTRAINTS = [
@@ -1537,7 +1538,7 @@ export class FooterRagdoll {
   drawCircle(circle) {
     this.ctx.beginPath();
     this.ctx.arc(circle.x - this.cameraX, circle.y - this.cameraY, circle.r, 0, Math.PI * 2);
-    this.ctx.fillStyle = "#fff";
+    this.ctx.fillStyle = INK;
     this.ctx.fill();
     this.ctx.lineWidth = 1.25;
     this.ctx.strokeStyle = RED;

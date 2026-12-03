@@ -2,7 +2,7 @@
    Guide positions: 48, 203, 356, 664, 876, 896, 1085, 1382, 1696, 1868.
    Named tracks preserve the asymmetric halves and their central 20 px gutter. */
 .editorial-2026 {
-  --red: #ee2c3d;
+  --red: var(--brand-red);
   --paper: #fff;
   --grid-left: max(20px, calc(100vw * 48 / 1908));
   --grid-right: max(20px, calc(100vw * 40 / 1908));
@@ -12,7 +12,7 @@
   --editorial-small: clamp(15px, 1.398vw, 27px);
   --editorial-micro: clamp(12px, 1.048vw, 20px);
   --editorial-space: clamp(72px, 8vw, 152px);
-  --editorial-red: #ee2c3d;
+  --editorial-red: var(--brand-red);
 }
 .editorial-2026 .editorial-grid {
   display: grid;
